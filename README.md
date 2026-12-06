@@ -1,2 +1,3 @@
 # UCS751
-Simulation and Modelling
+Mannat Bhardwaj
+102303148
